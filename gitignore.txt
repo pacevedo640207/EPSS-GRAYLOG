@@ -1,0 +1,49 @@
+# ─── Datos generados — nunca versionar el CSV de EPSS ────────────────────────
+# El fichero CSV puede pesar 30+ MB y se regenera en cada ejecución.
+# Lo que se versiona es el SCRIPT que lo genera, no el dato en sí.
+epss_scores.csv
+epss_scores.csv.tmp
+epss_scores-current.csv.gz
+*.csv.gz
+*.csv.tmp
+
+# ─── Python ──────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.eggs/
+*.egg-info/
+dist/
+build/
+
+# ─── Logs ────────────────────────────────────────────────────────────────────
+*.log
+logs/
+
+# ─── Editores y SO ───────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ─── Secretos — nunca versionar credenciales ─────────────────────────────────
+.env
+.env.*
+secrets/
+*.key
+*.pem
